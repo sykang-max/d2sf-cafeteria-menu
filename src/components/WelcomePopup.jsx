@@ -69,11 +69,12 @@ export default function WelcomePopup() {
         setOpen(true);
         return;
       }
-      // 2) 주간 환영 인사 (주 1회)
+      // 2) 주간 환영 인사 (주 1회) — 크리스마스 시즌 중에는 매주 산타 버전으로 노출
       const week = getWeekNumber(new Date());
       if (localStorage.getItem("popupLastShownWeek") === String(week)) return;
       const idx = (((week - BASE_WEEK) % MESSAGES.length) + MESSAGES.length) % MESSAGES.length;
       setMessage(MESSAGES[idx]);
+      setChristmas(isChristmasSeason());
       setMode("welcome");
       setOpen(true);
       localStorage.setItem("popupLastShownWeek", String(week));
