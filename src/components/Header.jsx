@@ -2,6 +2,7 @@ import React from "react";
 import { ChevronDown, Sparkles, MessageCircle } from "lucide-react";
 import { BRAND } from "../theme.js";
 import { isCurrentWeek } from "../lib/weekDates.js";
+import FarewellCountdown from "./FarewellCountdown.jsx";
 
 /**
  * 상단 그린 바 헤더 — D2SF 로고 + 타이틀 + 주차 선택 + 옐로우 배지.
@@ -89,6 +90,7 @@ export default function Header({ weeks, weekId, onWeekChange, chatEnabled = fals
           )}
         </div>
       </div>
+      <FarewellCountdown />
     </header>
   );
 }
