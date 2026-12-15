@@ -267,7 +267,7 @@ export default function HalloweenGame({ onClose, fxOn, onToggleFx }) {
                     onBlur={commitName}
                     disabled={phase === "playing"}
                     maxLength={20}
-                    placeholder="예: 에봄"
+                    placeholder="예: 우리팀"
                     className="w-full min-w-0 rounded-lg bg-black/30 px-2.5 py-1.5 text-[14px] outline-none ring-1 ring-white/15 focus:ring-2 focus:ring-[#F27A1A] disabled:opacity-50"
                   />
                 </label>

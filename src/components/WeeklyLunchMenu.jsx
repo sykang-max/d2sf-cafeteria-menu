@@ -378,7 +378,7 @@ export default function WeeklyLunchMenu({ week, relation = "current" }) {
           <Info size={13} className="mt-0.5 shrink-0" />
           출처: 화재서초 식단표 · Slack D2SF #5_공유해요_지하식당 · 칼로리는 추정치 · 매주 공지로 업데이트
         </footer>
-        <p className="mt-3 text-center text-[11px] text-stone-400">© 2026 Seoyoon Kang · evom.ai</p>
+        <p className="mt-3 text-center text-[11px] text-stone-400">© D2SF 카페테리아 주간 메뉴</p>
       </div>
     </div>
   );

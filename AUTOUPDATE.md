@@ -43,7 +43,7 @@
 - 크롭 2~3장을 다시 열어 새 메뉴 파일의 요일·코너·대표메뉴가 포스터와 일치하는지 확인하고 불일치 수정.
 
 ## STEP 7 — 커밋·푸시
-- `git config user.email "menu-bot@evom.ai"` / `git config user.name "menu-bot"`.
+- `git config user.email "actions@users.noreply.github.com"` / `git config user.name "menu-bot"`.
 - 스테이징: `src/data/menu-2026-w<N+1>.js`, `src/data/index.js`, (생성됐다면) `public/og/`, `public/og.png`. **`index.html`·다른 파일·Slack 채널명·브랜딩 텍스트는 건드리지 말 것.**
 - 커밋 메시지(따옴표 없이): `식단표 자동 업데이트: <label> (<range>)`.
 - `git push origin main`. 푸시가 인증으로 실패하면 `gh pr create --fill --base main`로 PR을 연다. 어느 쪽이 됐는지 보고.
